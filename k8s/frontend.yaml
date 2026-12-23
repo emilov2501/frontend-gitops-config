@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: nginx:1.27.5
+          image: emilov/frontend-gitops-demo:65840ca44e5f6c753d32418d58a0c819b162cd52
           ports:
             - containerPort: 80
           readinessProbe:
