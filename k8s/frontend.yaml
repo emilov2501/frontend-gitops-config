@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: emilov/frontend-gitops-demo:73c7572ed79b25b4455a72c03ef3ceb85276f602
+          image: emilov/frontend-gitops-demo:1b497b01aa6d9ac7df0cf8ce09d3a7ec18c4f52e
           ports:
             - containerPort: 80
           readinessProbe:
